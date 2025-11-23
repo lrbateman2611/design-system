@@ -16,6 +16,6 @@
     "prettier": "^3.2.5",
     "turbo": "^2.6.0"
   },
-  "packageManager": "pnpm@8.15.6",
+  "packageManager": "pnpm@10.20.0",
   "name": "design-system"
 }
